@@ -8,4 +8,4 @@
 
 - ***The task of*** community detection over complex networks ***is of paramount importance*** in a multitude of applications. 
 
-- ... an egonet-tensor (EgoTen) based algorithm is developed ***in a divide-and-conquer (DC) fashion*** ...
+- ... an egonet-tensor (EgoTen) based algorithm is developed ***in a divide-and-conquer (DC) fashion*** ... / We employ following two steps to select relevant paths ***in a greedy fashion***. *(a)*
