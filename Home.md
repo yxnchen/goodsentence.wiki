@@ -1,1 +1,2 @@
+![_header](https://github.com/easonchan1113/goodsentence/blob/master/_header.png)
 > This Wiki is used to accumulate good sentences for research paper writing.
