@@ -5,3 +5,5 @@
 - The ***complexity*** of structural dependency and heterogeneity of links ***produces obstacles for*** link prediction in heterogeneous networks.
 
 - There are ***two typical ways of handling*** the link prediction ***problem*** in heterogeneous networks.
+
+- ***The task of*** community detection over complex networks ***is of paramount importance*** in a multitude of applications. 
