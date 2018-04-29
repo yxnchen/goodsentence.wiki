@@ -9,4 +9,5 @@
 ## Experiment
 ## Functional Sentence
 ## Other
+- [Other](https://github.com/easonchan1113/goodsentence/wiki/Other)
 ## Unusual but Useful Words
