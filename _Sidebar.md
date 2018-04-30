@@ -1,3 +1,4 @@
+## [Home](https://github.com/easonchan1113/goodsentence/wiki)
 ## Title Naming
 - [Title Naming](https://github.com/easonchan1113/goodsentence/wiki/Title-Naming)
 ## Introduction
