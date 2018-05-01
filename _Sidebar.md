@@ -8,7 +8,7 @@
 ## Methodology
 - [Methodology Naming](https://github.com/easonchan1113/goodsentence/wiki/Title-and-Methodology-Naming)
 ## Experiment
-- [Data Description and Experiment Setting](https://github.com/easonchan1113/goodsentence/wiki/Data-Description-and-Experiment-Setting)
+- [Data Description and Experimental Setting](https://github.com/easonchan1113/goodsentence/wiki/Data-Description-and-Experimental-Setting)
 - [Result and Analysis
 ](https://github.com/easonchan1113/goodsentence/wiki/Result-and-Analysis)
 ## Functional Sentence
