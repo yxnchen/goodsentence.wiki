@@ -1,7 +1,6 @@
 ![_header](https://github.com/easonchan1113/goodsentence/blob/master/_header.png)
 > This Wiki is used to accumulate good sentences for research paper writing.
- Title Naming
-==============================================
+## Title Naming
 - [Title Naming](https://github.com/easonchan1113/goodsentence/wiki/Title-Naming)
 ## Introduction
 - [Introduction](https://github.com/easonchan1113/goodsentence/wiki/Introduction)
